@@ -1,16 +1,125 @@
-# React + Vite
+# 📸 SnapGrid - React Image Gallery
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Project Preview](./preview.png)
 
-Currently, two official plugins are available:
+A modern and responsive image gallery application built using React, Axios, and Tailwind CSS.  
+This project dynamically fetches images from the Picsum API and displays them in a clean gallery layout with pagination support.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+# 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Dynamic image fetching using Axios
+- Responsive gallery UI
+- Reusable Card component
+- Pagination (Next / Prev buttons)
+- Loading indicator while fetching data
+- Clean dark-themed interface
+- External image links support
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# 🛠️ Tech Stack
+
+- React.js
+- Axios
+- Tailwind CSS
+- Vite
+
+---
+
+# 📂 Folder Structure
+
+```bash
+src/
+│
+├── components/
+│   └── Card.jsx
+│
+├── App.jsx
+├── main.jsx
+└── App.css
+```
+
+---
+
+# ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/snapgrid.git
+```
+
+Move into the project directory:
+
+```bash
+cd snapgrid
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start development server:
+
+```bash
+npm run dev
+```
+
+---
+
+# 🌐 API Used
+
+This project uses the Picsum Photos API:
+
+```bash
+https://picsum.photos/v2/list
+```
+
+---
+
+# 📸 Preview
+
+## Gallery Interface
+
+![Gallery Screenshot](./preview.png)
+
+---
+
+# 🎯 Learning Goals
+
+This project helped practice:
+
+- API handling in React
+- Axios requests
+- React Hooks (`useState`, `useEffect`)
+- Component-based architecture
+- Pagination logic
+- Tailwind CSS styling
+- Dynamic rendering using `.map()`
+
+---
+
+# 🔥 Future Improvements
+
+- Search functionality
+- Infinite scrolling
+- Image modal preview
+- Skeleton loading animation
+- Lazy loading images
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome.  
+Feel free to fork this repository and improve the project.
+
+---
+
+# 📄 License
+
+This project is open-source and available under the MIT License.
