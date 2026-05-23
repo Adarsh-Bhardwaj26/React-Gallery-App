@@ -1,20 +1,20 @@
-# 📸 SnapGrid - React Image Gallery
+# 📸 React Gallery App
 
 ![Project Preview](./preview.png)
 
 A modern and responsive image gallery application built using React, Axios, and Tailwind CSS.  
-This project dynamically fetches images from the Picsum API and displays them in a clean gallery layout with pagination support.
+This project dynamically fetches images from the Picsum Photos API and displays them in a clean grid layout with pagination support.
 
 ---
 
 # 🚀 Features
 
 - Dynamic image fetching using Axios
-- Responsive gallery UI
+- Responsive gallery layout
 - Reusable Card component
-- Pagination (Next / Prev buttons)
+- Pagination support (Next / Previous)
 - Loading indicator while fetching data
-- Clean dark-themed interface
+- Clean dark-themed user interface
 - External image links support
 
 ---
@@ -37,8 +37,8 @@ src/
 │   └── Card.jsx
 │
 ├── App.jsx
+├── App.css
 ├── main.jsx
-└── App.css
 ```
 
 ---
@@ -48,13 +48,13 @@ src/
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/snapgrid.git
+git clone https://github.com/Adarsh-Bhardwaj26/React-Gallery-App.git
 ```
 
 Move into the project directory:
 
 ```bash
-cd snapgrid
+cd React-Gallery-App
 ```
 
 Install dependencies:
@@ -63,7 +63,7 @@ Install dependencies:
 npm install
 ```
 
-Start development server:
+Start the development server:
 
 ```bash
 npm run dev
@@ -89,7 +89,7 @@ https://picsum.photos/v2/list
 
 ---
 
-# 🎯 Learning Goals
+# 🎯 Learning Objectives
 
 This project helped practice:
 
@@ -108,18 +108,13 @@ This project helped practice:
 - Search functionality
 - Infinite scrolling
 - Image modal preview
-- Skeleton loading animation
+- Skeleton loading animations
 - Lazy loading images
 
 ---
 
 # 🤝 Contributing
 
-Contributions are welcome.  
-Feel free to fork this repository and improve the project.
+This is a personal learning project created for practicing React concepts and API integration.
 
 ---
-
-# 📄 License
-
-This project is open-source and available under the MIT License.
